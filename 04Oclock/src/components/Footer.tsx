@@ -32,18 +32,36 @@ const Footer = () => {
               </p>
             </div>
 
-            {/* Column 2: Company Links */}
+            {/* Column 2: Products */}
+            <div>
+              <h4 className="footer-col-title">Products</h4>
+              <ul className="footer-links-list">
+                <li className="footer-link-item"><Link to="/tankerseva">TankerSeva</Link></li>
+              </ul>
+            </div>
+
+            {/* Column 3: Company Links */}
             <div>
               <h4 className="footer-col-title">Company</h4>
               <ul className="footer-links-list">
                 <li className="footer-link-item"><Link to="/about">About Us</Link></li>
-                <li className="footer-link-item"><Link to="/services">Services</Link></li>
+                <li className="footer-link-item"><Link to="/services">Our Services</Link></li>
                 <li className="footer-link-item"><Link to="/works">Our Works</Link></li>
                 <li className="footer-link-item"><Link to="/contact">Contact Us</Link></li>
               </ul>
             </div>
 
-            {/* Column 3: Contact Information */}
+            {/* Column 4: Legal */}
+            <div>
+              <h4 className="footer-col-title">Legal</h4>
+              <ul className="footer-links-list">
+                <li className="footer-link-item"><Link to="/tankerseva/privacy">Privacy Policy – TankerSeva</Link></li>
+                <li className="footer-link-item"><Link to="/tankerseva/terms">Terms & Conditions – TankerSeva</Link></li>
+                <li className="footer-link-item"><Link to="/tankerseva/delete-account">Account & Data Deletion – TankerSeva</Link></li>
+              </ul>
+            </div>
+
+            {/* Column 5: Contact Information */}
             <div>
               <h4 className="footer-col-title">Contact</h4>
               <div className="footer-contact-info">

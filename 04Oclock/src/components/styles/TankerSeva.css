@@ -1,0 +1,355 @@
+/* TankerSeva Product & Legal Pages Stylesheet */
+.ts-page {
+  width: 100%;
+  min-height: 100vh;
+  background-color: var(--backgroundColor);
+  color: #eae5ec;
+  padding-top: 100px;
+}
+
+.ts-container {
+  max-width: var(--cMaxWidth);
+  width: var(--cWidth);
+  margin: 0 auto;
+}
+
+/* Breadcrumb */
+.ts-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #888;
+  margin-bottom: 28px;
+}
+
+.ts-breadcrumb a {
+  color: #aaa;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.ts-breadcrumb a:hover {
+  color: var(--accentColor);
+}
+
+.ts-breadcrumb-sep {
+  opacity: 0.45;
+}
+
+.ts-breadcrumb-current {
+  color: #ffffff;
+  font-weight: 600;
+}
+
+/* Hero Section */
+.ts-hero {
+  padding: 40px 0 64px;
+  text-align: center;
+  position: relative;
+}
+
+.ts-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: rgba(56, 189, 248, 0.1);
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  color: #7dd3fc;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+}
+
+.ts-hero-title {
+  font-size: clamp(32px, 5.5vw, 62px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  color: #ffffff;
+  line-height: 1.1;
+  margin: 0 auto 18px;
+  max-width: 920px;
+}
+
+.ts-hero-tagline {
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #38bdf8;
+  margin-bottom: 16px;
+}
+
+.ts-hero-subtitle {
+  font-size: clamp(16px, 2vw, 19px);
+  color: #a3a3a3;
+  max-width: 740px;
+  margin: 0 auto 32px;
+  line-height: 1.65;
+}
+
+.ts-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 14px;
+}
+
+.ts-btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  background: #38bdf8;
+  color: #031525;
+  font-size: 14px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.2s ease, background-color 0.2s ease;
+}
+
+.ts-btn-primary:hover {
+  background: #7dd3fc;
+  transform: translateY(-1px);
+}
+
+.ts-btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 13px 26px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.ts-btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.12);
+  border-color: rgba(255, 255, 255, 0.35);
+}
+
+/* Sections */
+.ts-section {
+  padding: 56px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.ts-section-head {
+  margin-bottom: 36px;
+}
+
+.ts-section-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+.ts-section-title {
+  font-size: clamp(24px, 3.6vw, 38px);
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: -0.5px;
+  margin: 0 0 12px;
+}
+
+.ts-section-desc {
+  font-size: 16px;
+  color: #9ca3af;
+  max-width: 720px;
+  line-height: 1.65;
+  margin: 0;
+}
+
+/* Grids & Cards */
+.ts-grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+.ts-grid-3 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+@media screen and (min-width: 768px) {
+  .ts-grid-2 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .ts-grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .ts-grid-3 {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+.ts-card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 16px;
+  padding: 28px;
+  transition: border-color 0.2s ease, transform 0.2s ease;
+}
+
+.ts-card:hover {
+  border-color: rgba(56, 189, 248, 0.35);
+  transform: translateY(-2px);
+}
+
+.ts-card-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(56, 189, 248, 0.12);
+  color: #38bdf8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  margin-bottom: 16px;
+}
+
+.ts-card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 10px;
+}
+
+.ts-card p {
+  font-size: 14.5px;
+  color: #a3a3a3;
+  line-height: 1.65;
+  margin: 0;
+}
+
+.ts-list {
+  list-style: none;
+  padding: 0;
+  margin: 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ts-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 14.5px;
+  color: #cbd5e1;
+  line-height: 1.55;
+}
+
+.ts-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 8px;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #38bdf8;
+}
+
+/* Legal Document Layout */
+.ts-legal-wrap {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 20px 0 60px;
+}
+
+.ts-legal-header {
+  padding-bottom: 28px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.ts-legal-title {
+  font-size: clamp(28px, 4.5vw, 44px);
+  font-weight: 800;
+  color: #ffffff;
+  margin: 0 0 12px;
+  line-height: 1.15;
+}
+
+.ts-legal-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  font-size: 13.5px;
+  color: #94a3b8;
+}
+
+.ts-legal-body {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+.ts-legal-section h2 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ffffff;
+  margin: 0 0 12px;
+}
+
+.ts-legal-section p {
+  font-size: 15.5px;
+  color: #cbd5e1;
+  line-height: 1.75;
+  margin: 0 0 12px;
+}
+
+.ts-legal-section ul {
+  margin: 8px 0 12px;
+  padding-left: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.ts-legal-section li {
+  font-size: 15px;
+  color: #cbd5e1;
+  line-height: 1.65;
+}
+
+.ts-legal-section a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+
+.ts-legal-section a:hover {
+  text-decoration: underline;
+}
+
+.ts-info-box {
+  background: rgba(56, 189, 248, 0.06);
+  border: 1px solid rgba(56, 189, 248, 0.22);
+  border-radius: 12px;
+  padding: 20px 24px;
+}
+
+.ts-info-box p:last-child {
+  margin-bottom: 0;
+}

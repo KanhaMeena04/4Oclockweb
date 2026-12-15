@@ -33,6 +33,17 @@ export const SEO: React.FC<SEOProps> = ({ title, description, canonical }) => {
       ogDesc.setAttribute("content", description);
     }
 
+    // Update canonical URL
+    if (canonical) {
+      let linkCanonical = document.querySelector('link[rel="canonical"]');
+      if (!linkCanonical) {
+        linkCanonical = document.createElement("link");
+        linkCanonical.setAttribute("rel", "canonical");
+        document.head.appendChild(linkCanonical);
+      }
+      linkCanonical.setAttribute("href", canonical);
+    }
+
     // Structured Data JSON-LD
     let script = document.querySelector("#structured-data-jsonld");
     if (!script) {

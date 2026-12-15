@@ -8,6 +8,10 @@ import { ServicesPage } from "./pages/ServicesPage";
 import { WorksPage } from "./pages/WorksPage";
 import { WorkDetailPage } from "./pages/WorkDetailPage";
 import { ContactPage } from "./pages/ContactPage";
+import { TankerSevaPage } from "./pages/TankerSevaPage";
+import { TankerSevaPrivacyPage } from "./pages/TankerSevaPrivacyPage";
+import { TankerSevaTermsPage } from "./pages/TankerSevaTermsPage";
+import { TankerSevaDeleteAccountPage } from "./pages/TankerSevaDeleteAccountPage";
 import { useEffect } from "react";
 import setSplitText from "./components/utils/splitText";
 
@@ -93,30 +97,48 @@ function AppContent() {
     setSplitText();
   }, [path]);
 
+  const normalizedPath = path.length > 1 ? path.replace(/\/+$/, "") : path;
+
   const renderPage = () => {
-    if (path === "/" || path === "") {
+    if (normalizedPath === "/" || normalizedPath === "") {
       return <HomePage />;
     }
 
-    if (path === "/about") {
+    if (normalizedPath === "/about") {
       return <AboutPage />;
     }
 
-    if (path === "/services") {
+    if (normalizedPath === "/services") {
       return <ServicesPage />;
     }
 
-    if (path === "/works") {
+    if (normalizedPath === "/works") {
       return <WorksPage />;
     }
 
-    if (path.startsWith("/works/")) {
-      const slug = path.replace("/works/", "");
+    if (normalizedPath.startsWith("/works/")) {
+      const slug = normalizedPath.replace("/works/", "");
       return <WorkDetailPage slug={slug} />;
     }
 
-    if (path === "/contact") {
+    if (normalizedPath === "/contact") {
       return <ContactPage />;
+    }
+
+    if (normalizedPath === "/tankerseva") {
+      return <TankerSevaPage />;
+    }
+
+    if (normalizedPath === "/tankerseva/privacy") {
+      return <TankerSevaPrivacyPage />;
+    }
+
+    if (normalizedPath === "/tankerseva/terms") {
+      return <TankerSevaTermsPage />;
+    }
+
+    if (normalizedPath === "/tankerseva/delete-account") {
+      return <TankerSevaDeleteAccountPage />;
     }
 
     // Unknown route → 404 page
