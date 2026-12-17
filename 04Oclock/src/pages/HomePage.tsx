@@ -1,5 +1,6 @@
 import React from "react";
 import { SEO } from "../components/SEO";
+import Testimonials from "../components/Testimonials";
 import Landing from "../components/Landing";
 import TechStack from "../components/TechStack";
 import { Link } from "../router";
@@ -165,6 +166,8 @@ export const HomePage: React.FC = () => {
           </Link>
         </div>
       </div>
+
+      <Testimonials />
     </>
   );
 };

@@ -446,17 +446,26 @@
 /* Responsive Scaling (< 768px) */
 @media only screen and (max-width: 768px) {
   .minds-cloud-wrapper {
-    gap: 14px 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px 8px;
+    justify-items: center;
+    align-items: center;
   }
 
   .minds-bubble.huge {
-    width: 140px;
-    height: 140px;
+    width: 102px;
+    height: 102px;
+  }
+
+  .minds-bubble:last-child {
+    grid-column: 1 / -1;
+    justify-self: center;
   }
 
   .minds-bubble.large {
-    width: 120px;
-    height: 120px;
+    width: 94px;
+    height: 94px;
   }
 
   .minds-bubble.medium {

@@ -1,5 +1,4 @@
 import React, { useState } from "react";
-import { FaEnvelope, FaMapMarkerAlt } from "react-icons/fa";
 import "./styles/GlassContact.css";
 
 interface GlassContactProps {
@@ -48,55 +47,8 @@ export const GlassContact: React.FC<GlassContactProps> = () => {
   return (
     <div className="glass-contact-section" id="contact">
       {/* Main Glass Container Card */}
-      <div className="glass-contact-card">
-        {/* Left Information Box */}
-        <div className="glass-info-panel">
-          <h2 className="glass-info-header">Contact Information</h2>
-
-          <div className="glass-info-list">
-            {/* Email Row */}
-            <div className="glass-info-item">
-              <div className="glass-info-icon-box">
-                <FaEnvelope />
-              </div>
-              <div className="glass-info-text">
-                <a href="mailto:4oclocktechnologies.info@gmail.com">
-                  4oclocktechnologies.info@gmail.com
-                </a>
-              </div>
-            </div>
-
-            {/* Head Office (Australia) */}
-            <div className="glass-info-item">
-              <div className="glass-info-icon-box">
-                <FaMapMarkerAlt />
-              </div>
-              <div className="glass-info-text">
-                <span style={{ fontSize: "11px", fontWeight: 700, color: "var(--accentColor)", display: "block", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "2px" }}>
-                  Head Office
-                </span>
-                1 Barrett, Kensington, Victoria, Australia
-              </div>
-            </div>
-
-            {/* India Office (Indore) */}
-            <div className="glass-info-item">
-              <div className="glass-info-icon-box">
-                <FaMapMarkerAlt />
-              </div>
-              <div className="glass-info-text">
-                <span style={{ fontSize: "11px", fontWeight: 700, color: "var(--accentColor)", display: "block", textTransform: "uppercase", letterSpacing: "1px", marginBottom: "2px" }}>
-                  India Office
-                </span>
-                Scheme No 114, Dewas Road, Indore, Madhya Pradesh, India
-              </div>
-            </div>
-          </div>
-
-
-        </div>
-
-        {/* Right Form Panel */}
+      <div className="glass-contact-card" style={{ gridTemplateColumns: "1fr", maxWidth: "680px", margin: "0 auto" }}>
+        {/* Form Panel */}
         <div className="glass-form-panel">
           {submitted ? (
             <div className="glass-success-msg">

@@ -43,21 +43,10 @@ const Landing = ({ children }: PropsWithChildren) => {
         04 O'CLOCK
       </div>
 
-      {/* Scroll Down Action Button */}
-      <button
-        className="hero-hand-scroll-btn"
-        onClick={handleScrollDown}
-        aria-label="Start Here - Scroll Down"
-        title="Start Here"
-      >
-        <span className="hero-hand-scroll-text">START HERE</span>
-        <MdKeyboardArrowDown className="hero-hand-scroll-icon" />
-      </button>
-
       {/* Foreground Content Overlay */}
       <div className="hero-content-overlay">
         {/* Center Main Statement Block */}
-        <div className="hero-statement-block">
+        <div className="hero-statement-block" style={{ transform: "translateY(-42px)" }}>
           <h2 className="hero-main-statement">"WE MAKE IT COUNT"</h2>
         </div>
 

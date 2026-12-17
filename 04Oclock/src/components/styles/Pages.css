@@ -731,3 +731,28 @@
     z-index: 3;
   }
 }
+
+/* Tighter, balanced section & mobile spacing */
+@media screen and (max-width: 768px) {
+  .page-wrapper {
+    padding-top: 76px;
+  }
+  .page-hero {
+    padding: 28px 0 20px 0;
+  }
+  .page-hero-subtitle {
+    margin-bottom: 16px;
+  }
+  .section-head {
+    margin-bottom: 24px;
+  }
+  .section-container {
+    padding-top: 36px !important;
+    padding-bottom: 36px !important;
+  }
+  .cta-banner {
+    margin-top: 28px;
+    margin-bottom: 28px;
+    padding: 32px 20px;
+  }
+}

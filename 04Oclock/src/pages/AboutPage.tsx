@@ -1,5 +1,6 @@
 import React from "react";
 import { SEO } from "../components/SEO";
+import Testimonials from "../components/Testimonials";
 import { Link } from "../router";
 import { ValuesInfographic } from "../components/ValuesInfographic";
 import { WhyChooseUsDiagram } from "../components/WhyChooseUsDiagram";
@@ -179,22 +180,22 @@ export const AboutPage: React.FC = () => {
                     <h4 style={{ fontSize: "13px", color: "var(--accentColor)", fontWeight: 800, textTransform: "uppercase", letterSpacing: "1px", marginBottom: "8px" }}>
                       ⚡ 4 Pillars of Excellence
                     </h4>
-                    <div className="responsive-grid-2" style={{ gap: "8px" }}>
-                      <div style={{ padding: "8px 10px", background: "rgba(255, 255, 255, 0.04)", borderRadius: "8px", border: "1px solid rgba(255, 255, 255, 0.08)" }}>
-                        <div style={{ fontSize: "12px", fontWeight: 800, color: "#fff" }}>1. Design</div>
-                        <div style={{ fontSize: "11px", color: "#aaa", marginTop: "1px" }}>Human-centered UI</div>
+                    <div style={{ display: "grid", gridTemplateColumns: "repeat(2, 1fr)", gap: "10px" }}>
+                      <div style={{ padding: "12px", background: "linear-gradient(145deg, rgba(229, 193, 88, 0.08), rgba(255, 255, 255, 0.03))", borderRadius: "12px", border: "1px solid rgba(229, 193, 88, 0.22)" }}>
+                        <div style={{ fontSize: "12.5px", fontWeight: 800, color: "#fff" }}>1. Design</div>
+                        <div style={{ fontSize: "11px", color: "#cbd5e1", marginTop: "2px" }}>Human-centered UI</div>
                       </div>
-                      <div style={{ padding: "8px 10px", background: "rgba(255, 255, 255, 0.04)", borderRadius: "8px", border: "1px solid rgba(255, 255, 255, 0.08)" }}>
-                        <div style={{ fontSize: "12px", fontWeight: 800, color: "#fff" }}>2. Speed</div>
-                        <div style={{ fontSize: "11px", color: "#aaa", marginTop: "1px" }}>Rapid velocity</div>
+                      <div style={{ padding: "12px", background: "linear-gradient(145deg, rgba(229, 193, 88, 0.08), rgba(255, 255, 255, 0.03))", borderRadius: "12px", border: "1px solid rgba(229, 193, 88, 0.22)" }}>
+                        <div style={{ fontSize: "12.5px", fontWeight: 800, color: "#fff" }}>2. Speed</div>
+                        <div style={{ fontSize: "11px", color: "#cbd5e1", marginTop: "2px" }}>Rapid velocity</div>
                       </div>
-                      <div style={{ padding: "8px 10px", background: "rgba(255, 255, 255, 0.04)", borderRadius: "8px", border: "1px solid rgba(255, 255, 255, 0.08)" }}>
-                        <div style={{ fontSize: "12px", fontWeight: 800, color: "#fff" }}>3. Security</div>
-                        <div style={{ fontSize: "11px", color: "#aaa", marginTop: "1px" }}>Enterprise grade</div>
+                      <div style={{ padding: "12px", background: "linear-gradient(145deg, rgba(229, 193, 88, 0.08), rgba(255, 255, 255, 0.03))", borderRadius: "12px", border: "1px solid rgba(229, 193, 88, 0.22)" }}>
+                        <div style={{ fontSize: "12.5px", fontWeight: 800, color: "#fff" }}>3. Security</div>
+                        <div style={{ fontSize: "11px", color: "#cbd5e1", marginTop: "2px" }}>Enterprise grade</div>
                       </div>
-                      <div style={{ padding: "8px 10px", background: "rgba(255, 255, 255, 0.04)", borderRadius: "8px", border: "1px solid rgba(255, 255, 255, 0.08)" }}>
-                        <div style={{ fontSize: "12px", fontWeight: 800, color: "#fff" }}>4. Scale</div>
-                        <div style={{ fontSize: "11px", color: "#aaa", marginTop: "1px" }}>High availability</div>
+                      <div style={{ padding: "12px", background: "linear-gradient(145deg, rgba(229, 193, 88, 0.08), rgba(255, 255, 255, 0.03))", borderRadius: "12px", border: "1px solid rgba(229, 193, 88, 0.22)" }}>
+                        <div style={{ fontSize: "12.5px", fontWeight: 800, color: "#fff" }}>4. Scale</div>
+                        <div style={{ fontSize: "11px", color: "#cbd5e1", marginTop: "2px" }}>High availability</div>
                       </div>
                     </div>
                   </div>
@@ -250,6 +251,8 @@ export const AboutPage: React.FC = () => {
           </Link>
         </div>
       </div>
+
+      <Testimonials />
     </div>
   );
 };

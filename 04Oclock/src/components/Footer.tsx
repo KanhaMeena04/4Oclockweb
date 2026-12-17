@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { MdArrowOutward } from "react-icons/md";
+import { FaWhatsapp } from "react-icons/fa";
 import { Link } from "../router";
 import { CONTACT_CONFIG } from "../data/contact";
 import "./styles/Footer.css";
@@ -67,9 +68,33 @@ const Footer = () => {
               <div className="footer-contact-info">
                 <p>Email: <a href={`mailto:${CONTACT_CONFIG.email}`}>{CONTACT_CONFIG.email}</a></p>
                 <p>Location: {CONTACT_CONFIG.location}</p>
-                <Link to="/contact" className="footer-cta-link">
-                  Let's Talk <MdArrowOutward />
-                </Link>
+                <div style={{ display: "flex", alignItems: "center", gap: "12px", marginTop: "6px" }}>
+                  <Link to="/contact" className="footer-cta-link" style={{ marginTop: 0 }}>
+                    Let's Talk <MdArrowOutward />
+                  </Link>
+                  <a
+                    href="https://wa.me/918085270415"
+                    target="_blank"
+                    rel="noreferrer"
+                    aria-label="Chat on WhatsApp"
+                    style={{
+                      width: "36px",
+                      height: "36px",
+                      borderRadius: "50%",
+                      background: "#25D366",
+                      color: "#ffffff",
+                      display: "inline-flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      fontSize: "19px",
+                      boxShadow: "0 0 14px rgba(37, 211, 102, 0.65)",
+                      textDecoration: "none",
+                      flexShrink: 0,
+                    }}
+                  >
+                    <FaWhatsapp />
+                  </a>
+                </div>
               </div>
             </div>
           </div>

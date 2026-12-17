@@ -425,3 +425,16 @@
 
 
 
+
+@media screen and (min-width: 769px) {
+  .hero-statement-block {
+    align-self: flex-start;
+    text-align: left;
+    max-width: none;
+    margin-left: 0;
+  }
+  .hero-main-statement {
+    font-size: clamp(24px, 2.6vw, 36px);
+    white-space: nowrap;
+  }
+}

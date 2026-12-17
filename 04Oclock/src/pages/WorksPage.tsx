@@ -1,5 +1,6 @@
 import React, { useState } from "react";
 import { SEO } from "../components/SEO";
+import Testimonials from "../components/Testimonials";
 import { PROJECTS_DATA } from "../data/projects";
 import { ProjectCoverflow } from "../components/ProjectCoverflow";
 import { VideoModal } from "../components/VideoModal";
@@ -96,6 +97,8 @@ export const WorksPage: React.FC = () => {
         </div>
       </section>
       */}
+
+      <Testimonials />
 
       {/* Video Modal Component */}
       <VideoModal
