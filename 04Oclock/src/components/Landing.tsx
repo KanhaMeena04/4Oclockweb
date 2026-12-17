@@ -56,17 +56,6 @@ const Landing = ({ children }: PropsWithChildren) => {
 
       {/* Foreground Content Overlay */}
       <div className="hero-content-overlay">
-        {/* Top Header Block: Split "IDEAS HAVE A" (Left) and "TIME." (Right) */}
-        <div className="hero-split-header">
-          <h1 className="hero-split-title hero-title-left">
-            <span>IDEAS HAVE A</span>
-          </h1>
-
-          <div className="hero-split-title hero-title-right">
-            TIME.
-          </div>
-        </div>
-
         {/* Center Main Statement Block */}
         <div className="hero-statement-block">
           <h2 className="hero-main-statement">"WE MAKE IT COUNT"</h2>

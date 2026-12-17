@@ -1,4 +1,5 @@
 import React from "react";
+import Marquee from "react-fast-marquee";
 import "./styles/TechStack.css";
 
 // High-contrast clean vector SVG icons for 100% reliable rendering
@@ -305,6 +306,38 @@ export const TECH_STACK_GROUPS: TechGroup[] = [
   },
 ];
 
+const ALL_TECH_ITEMS: TechItem[] = TECH_STACK_GROUPS.flatMap((g) => g.items);
+const TECH_ROW_1 = ALL_TECH_ITEMS.slice(0, Math.ceil(ALL_TECH_ITEMS.length / 2));
+const TECH_ROW_2 = ALL_TECH_ITEMS.slice(Math.ceil(ALL_TECH_ITEMS.length / 2));
+
+const renderTechNode = (item: TechItem) => (
+  <div
+    key={item.id}
+    className={`tech-node-item ${item.highlighted ? "highlighted" : ""}`}
+    style={{ margin: "0 14px" }}
+    title={`${item.name} (${item.category})`}
+  >
+    <svg className="tech-node-dashed-svg" viewBox="0 0 121 121">
+      <circle
+        cx="60.5"
+        cy="60.5"
+        r="55.5"
+        fill="none"
+        stroke={item.highlighted ? "#ffffff" : "rgba(255, 255, 255, 0.22)"}
+        strokeWidth="1.5"
+        strokeDasharray="4 5"
+      />
+    </svg>
+
+    <div className="tech-node-circle">
+      <div className="tech-node-icon">
+        {TechIcons[item.iconKey] || TechIcons.react}
+      </div>
+      <span className="tech-node-label">{item.name}</span>
+    </div>
+  </div>
+);
+
 const TechStack: React.FC = () => {
   return (
     <section className="tech-stack-section">
@@ -319,47 +352,15 @@ const TechStack: React.FC = () => {
             </p>
           </div>
 
-          {/* Categorized Tech Stack Nodes in Flow Order */}
-          {TECH_STACK_GROUPS.map((group) => (
-            <div key={group.id} className="tech-flow-group">
-              <div className="tech-group-title-wrapper">
-                <div className="tech-group-line left" />
-                <h3 className="tech-group-title">{group.categoryName}</h3>
-                <div className="tech-group-line" />
-              </div>
-
-              <div className="tech-nodes-grid">
-                {group.items.map((item) => (
-                  <div
-                    key={item.id}
-                    className={`tech-node-item ${item.highlighted ? "highlighted" : ""}`}
-                    title={`${item.name} (${item.category})`}
-                  >
-                    {/* Dashed Circular Ring SVG */}
-                    <svg className="tech-node-dashed-svg" viewBox="0 0 121 121">
-                      <circle
-                        cx="60.5"
-                        cy="60.5"
-                        r="55.5"
-                        fill="none"
-                        stroke={item.highlighted ? "#ffffff" : "rgba(255, 255, 255, 0.22)"}
-                        strokeWidth="1.5"
-                        strokeDasharray="4 5"
-                      />
-                    </svg>
-
-                    {/* Inner Circle (Matte Black matching theme) */}
-                    <div className="tech-node-circle">
-                      <div className="tech-node-icon">
-                        {TechIcons[item.iconKey] || TechIcons.react}
-                      </div>
-                      <span className="tech-node-label">{item.name}</span>
-                    </div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          ))}
+          {/* 2-Line Continuous Marquee Cycle */}
+          <div style={{ display: "flex", flexDirection: "column", gap: "28px", overflow: "hidden", width: "100%" }}>
+            <Marquee speed={40} gradient={false} pauseOnHover direction="left">
+              {TECH_ROW_1.map(renderTechNode)}
+            </Marquee>
+            <Marquee speed={40} gradient={false} pauseOnHover direction="right">
+              {TECH_ROW_2.map(renderTechNode)}
+            </Marquee>
+          </div>
         </div>
       </div>
     </section>

@@ -712,3 +712,22 @@
   color: #06B6D4;
   font-size: 16px;
 }
+
+/* Mobile Scroll-Stacked Cards for About Page Mission / Vision / Philosophy */
+@media screen and (max-width: 768px) {
+  .mv-card {
+    position: sticky;
+    top: 92px;
+    z-index: 1;
+    background-color: #0b0b0d;
+    box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.75);
+  }
+  .mv-card:nth-child(2) {
+    top: 104px;
+    z-index: 2;
+  }
+  .mv-card:nth-child(3) {
+    top: 116px;
+    z-index: 3;
+  }
+}

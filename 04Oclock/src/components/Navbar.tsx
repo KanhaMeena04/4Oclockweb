@@ -42,13 +42,13 @@ const Navbar = () => {
     <>
       <header className={`header-wrapper ${isScrolled ? "scrolled" : ""}`}>
         <div className="header">
-          {/* Brand Logo Image 04.png */}
+          {/* Brand Logo Image IMPLOGO.png */}
           <Link to="/" className="brand-logo-link" data-cursor="disable">
             <img
-              src="/images/04.png"
+              src="/images/IMPLOGO.png"
               alt="04 O'Clock Technologies Logo"
               style={{
-                height: "42px",
+                height: "clamp(48px, 4.5vw, 62px)",
                 width: "auto",
                 objectFit: "contain",
                 display: "block",

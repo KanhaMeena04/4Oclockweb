@@ -321,7 +321,7 @@ export const ServicesBranchDiagram: React.FC = () => {
           {/* Central Hub Circle - Circle Logo */}
           <div className="services-center-hub">
             <img
-              src="/images/circlelogo.png"
+              src="/images/IMPLOGO.png"
               alt="04 O'Clock Technologies Logo"
               className="services-hub-logo"
             />

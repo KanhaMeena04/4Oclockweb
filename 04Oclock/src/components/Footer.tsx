@@ -16,10 +16,10 @@ const Footer = () => {
             <div className="footer-col-brand">
               <Link to="/" className="footer-brand-logo">
                 <img
-                  src="/images/04.png"
+                  src="/images/IMPLOGO.png"
                   alt="04 O'Clock Technologies Logo"
                   style={{
-                    height: "46px",
+                    height: "clamp(56px, 5vw, 70px)",
                     width: "auto",
                     objectFit: "contain",
                     display: "block",

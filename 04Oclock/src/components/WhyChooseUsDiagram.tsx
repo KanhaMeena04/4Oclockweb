@@ -1,4 +1,5 @@
 import React, { useState } from "react";
+import Marquee from "react-fast-marquee";
 import {
   MdOutlineHeadsetMic,
   MdOutlineCode,
@@ -247,17 +248,23 @@ export const WhyChooseUsDiagram: React.FC = () => {
             />
           </div>
 
-          <div className="why-choose-mobile-grid">
-            {WHY_CHOOSE_PILLARS.map((p) => (
-              <div key={`mob-${p.id}`} className="why-choose-mobile-card">
-                <div className="why-choose-mobile-icon-box">{p.icon}</div>
-                <div>
-                  <h3 className="why-choose-mobile-title">{p.title}</h3>
-                  <span className="why-choose-mobile-sub">{p.subtitle}</span>
-                  <p className="why-choose-mobile-desc">{p.description}</p>
+          <div className="why-choose-mobile-grid" style={{ display: "block", width: "100%", overflow: "hidden" }}>
+            <Marquee speed={35} gradient={false} pauseOnHover>
+              {WHY_CHOOSE_PILLARS.map((p) => (
+                <div
+                  key={`mob-${p.id}`}
+                  className="why-choose-mobile-card"
+                  style={{ width: "280px", margin: "0 10px", flexShrink: 0 }}
+                >
+                  <div className="why-choose-mobile-icon-box">{p.icon}</div>
+                  <div>
+                    <h3 className="why-choose-mobile-title">{p.title}</h3>
+                    <span className="why-choose-mobile-sub">{p.subtitle}</span>
+                    <p className="why-choose-mobile-desc">{p.description}</p>
+                  </div>
                 </div>
-              </div>
-            ))}
+              ))}
+            </Marquee>
           </div>
         </div>
 
