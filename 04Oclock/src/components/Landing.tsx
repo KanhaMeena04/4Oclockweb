@@ -1,17 +1,7 @@
 import { PropsWithChildren } from "react";
-import { MdKeyboardArrowDown } from "react-icons/md";
 import "./styles/Landing.css";
 
 const Landing = ({ children }: PropsWithChildren) => {
-  const handleScrollDown = () => {
-    const landingDiv = document.getElementById("landingDiv");
-    if (landingDiv && landingDiv.nextElementSibling) {
-      landingDiv.nextElementSibling.scrollIntoView({ behavior: "smooth" });
-    } else {
-      window.scrollTo({ top: window.innerHeight, behavior: "smooth" });
-    }
-  };
-
   return (
     <div className="landing-section" id="landingDiv">
       {/* Background Hero Video with Cinematic Blur Effect */}
