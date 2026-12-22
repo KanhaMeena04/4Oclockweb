@@ -56,16 +56,17 @@
 
 .coverflow-card-image-box {
   width: 100%;
-  height: 58%;
+  height: 62%;
   position: relative;
   overflow: hidden;
-  background-color: #000000;
+  background-color: #09090b;
+  cursor: zoom-in;
 }
 
 .coverflow-card-image-box img {
   width: 100%;
   height: 100%;
-  object-fit: cover;
+  object-fit: contain;
   image-rendering: -webkit-optimize-contrast;
   image-rendering: crisp-edges;
   backface-visibility: hidden;

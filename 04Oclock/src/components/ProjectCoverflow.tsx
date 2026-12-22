@@ -10,6 +10,7 @@ interface ProjectCoverflowProps {
 
 export const ProjectCoverflow: React.FC<ProjectCoverflowProps> = ({ projects }) => {
   const [activeIndex, setActiveIndex] = useState<number>(0);
+  const [previewImage, setPreviewImage] = useState<{ src: string; title: string } | null>(null);
   const [windowWidth, setWindowWidth] = useState<number>(
     typeof window !== "undefined" ? window.innerWidth : 1200
   );
@@ -142,7 +143,17 @@ export const ProjectCoverflow: React.FC<ProjectCoverflowProps> = ({ projects }) 
                   pointerEvents: isVisible ? "auto" : "none",
                 }}
               >
-                <div className="coverflow-card-image-box">
+                <div
+                  className="coverflow-card-image-box"
+                  onClick={(e: React.MouseEvent) => {
+                    e.stopPropagation();
+                    setPreviewImage({
+                      src: project.videoPoster || project.image,
+                      title: project.title,
+                    });
+                  }}
+                  title="Click to view full image"
+                >
                   <img
                     src={project.videoPoster || project.image}
                     alt={project.title}
@@ -205,6 +216,63 @@ export const ProjectCoverflow: React.FC<ProjectCoverflowProps> = ({ projects }) 
           />
         ))}
       </div>
+
+      {/* Full Image Lightbox Modal */}
+      {previewImage && (
+        <div
+          onClick={() => setPreviewImage(null)}
+          style={{
+            position: "fixed",
+            inset: 0,
+            backgroundColor: "rgba(0, 0, 0, 0.9)",
+            backdropFilter: "blur(8px)",
+            zIndex: 9999,
+            display: "flex",
+            flexDirection: "column",
+            alignItems: "center",
+            justifyContent: "center",
+            padding: "20px",
+          }}
+        >
+          <button
+            onClick={() => setPreviewImage(null)}
+            aria-label="Close image preview"
+            style={{
+              position: "absolute",
+              top: "20px",
+              right: "24px",
+              width: "40px",
+              height: "40px",
+              borderRadius: "50%",
+              border: "1px solid rgba(255,255,255,0.25)",
+              background: "rgba(255,255,255,0.1)",
+              color: "#ffffff",
+              fontSize: "22px",
+              cursor: "pointer",
+              display: "flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            ×
+          </button>
+          <img
+            src={previewImage.src}
+            alt={previewImage.title}
+            onClick={(e) => e.stopPropagation()}
+            style={{
+              maxWidth: "92vw",
+              maxHeight: "82vh",
+              objectFit: "contain",
+              borderRadius: "12px",
+              boxShadow: "0 20px 60px rgba(0, 0, 0, 0.7)",
+            }}
+          />
+          <p style={{ color: "#e5e7eb", marginTop: "14px", fontSize: "15px", fontWeight: 600 }}>
+            {previewImage.title}
+          </p>
+        </div>
+      )}
     </div>
   );
 };

@@ -1171,4 +1171,81 @@ export const PROJECTS_DATA: ProjectItem[] = [
       "4.9★ rating for travel booking experience and customer support",
     ],
   },
+  {
+    id: "interactmd",
+    slug: "interactmd-ai-clinical-simulation",
+    title: "InteractMD",
+    category: "Healthcare",
+    industry: "Healthcare AI | Web Platform",
+    shortDesc:
+      "AI-powered clinical simulation platform for medical students and healthcare professionals to practice realistic patient encounters, diagnosis, and treatment planning.",
+    fullDesc:
+      "InteractMD is an AI-powered clinical simulation platform designed to help medical students and healthcare professionals practice realistic patient encounters, clinical examinations, diagnosis, and treatment planning. It delivers interactive virtual patient experiences, OSCE-based assessments, and instant AI-driven performance feedback to enhance clinical confidence and medical competency.",
+    client: "InteractMD Health",
+    year: "2026",
+    technologies: ["React", "TypeScript", "Node.js", "OpenAI", "PostgreSQL"],
+    services: [
+      "Healthcare AI Platform",
+      "Web Development",
+      "UI/UX Design",
+      "OSCE Assessment Engine",
+    ],
+    image: "/Projects/intractmd.png",
+    hideVisitBtn: true,
+    challenge:
+      "Medical students and clinicians needed realistic, repeatable patient encounter practice with structured OSCE scoring outside limited physical clinical hours.",
+    solution:
+      "We built an interactive AI-driven virtual patient simulation platform with clinical history taking, examination workflows, diagnosis & treatment planning, and instant AI performance feedback.",
+    keyFeatures: [
+      "AI-Powered Virtual Patient Simulation",
+      "Clinical History Taking & Examination",
+      "Diagnosis & Treatment Planning",
+      "OSCE-Based Assessment & Scoring",
+      "AI Performance Evaluation & Feedback",
+    ],
+    results: [
+      "Realistic virtual patient encounters available 24/7",
+      "Structured OSCE-aligned scoring and instant feedback",
+      "Improved clinical confidence and diagnostic readiness",
+    ],
+  },
+  {
+    id: "medical-locum",
+    slug: "medical-locum-workforce-marketplace",
+    title: "Medical Locum",
+    category: "Healthcare",
+    industry: "HealthTech | Mobile App",
+    shortDesc:
+      "Smart healthcare workforce marketplace connecting hospitals with verified doctors and medical professionals for short-term and on-demand shifts.",
+    fullDesc:
+      "Medical Locum is a smart healthcare workforce marketplace that connects hospitals with verified doctors and medical professionals for short-term and on-demand shifts. The platform simplifies shift discovery, applications, hospital verification, secure payments, location-based matching, and attendance tracking, creating a reliable and seamless experience for both healthcare providers and professionals.",
+    client: "Medical Locum Network",
+    year: "2026",
+    technologies: ["React Native", "Node.js", "PostgreSQL", "Maps & Geo-Fencing", "Escrow Payments"],
+    services: [
+      "Mobile App Development",
+      "HealthTech Marketplace",
+      "Geo-Fenced Attendance",
+      "Escrow Payment Integration",
+    ],
+    image: "/Projects/drnuthi.png",
+    hideVisitBtn: true,
+    challenge:
+      "Hospitals faced urgent staffing gaps while verified doctors lacked a transparent, location-aware platform for discovering, applying to, and getting paid for short-term shifts.",
+    solution:
+      "We engineered a dual-sided HealthTech mobile marketplace featuring verified doctor/hospital onboarding, nearby shift discovery, geo-fenced check-in/check-out, escrow payouts, and reliability scoring.",
+    keyFeatures: [
+      "Nearby Medical Shift Discovery",
+      "Verified Doctors & Hospitals",
+      "Shift Applications & Management",
+      "Geo-Fenced Check-In & Check-Out",
+      "Secure Escrow Payments & Payouts",
+      "Ratings, Reviews & Reliability Scores",
+    ],
+    results: [
+      "Streamlined short-term shift discovery and fulfillment",
+      "Verified attendance via geo-fenced check-in and check-out",
+      "Transparent reliability scores and secure escrow payouts",
+    ],
+  },
 ];
